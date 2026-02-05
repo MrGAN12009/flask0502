@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>О компании</h1>
+    </div>
+</section>
+
+<section class="about-content">
+    <div class="container">
+        <div class="about-text">
+            <h2>{{ company_info.name }}</h2>
+            <p><strong>{{ company_info.tagline }}</strong></p>
+            <p>{{ company_info.description }}</p>
+            
+            <h3>Наша миссия</h3>
+            <p>Мы помогаем компаниям преуспевать в цифровую эпоху, предоставляя инновационные IT-решения мирового класса. Наша команда экспертов работает с передовыми технологиями, чтобы создавать продукты, которые меняют бизнес к лучшему.</p>
+            
+            <h3>Наши ценности</h3>
+            <ul class="values-list">
+                <li>✅ Инновации — мы всегда в поиске новых решений</li>
+                <li>✅ Качество — мы гарантируем высокие стандарты</li>
+                <li>✅ Надежность — наши клиенты могут на нас положиться</li>
+                <li>✅ Прозрачность — мы честны и открыты в общении</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>{{ company_info.established }}</h3>
+                <p>Год основания</p>
+            </div>
+            <div class="stat-item">
+                <h3>{{ company_info.employees }}</h3>
+                <p>Сотрудников</p>
+            </div>
+            <div class="stat-item">
+                <h3>200+</h3>
+                <p>Проектов</p>
+            </div>
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Счастливых клиентов</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

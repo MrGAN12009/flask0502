@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <h1 class="hero-title">{{ company_info.tagline }}</h1>
+        <p class="hero-subtitle">{{ company_info.description }}</p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Связаться с нами</a>
+    </div>
+</section>
+
+<section class="services-preview">
+    <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="services-grid">
+            {% for service in services %}
+            <div class="service-card">
+                <div class="service-icon">{{ service.icon }}</div>
+                <h3>{{ service.title }}</h3>
+                <p>{{ service.description }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>{{ company_info.established }}</h3>
+                <p>Год основания</p>
+            </div>
+            <div class="stat-item">
+                <h3>{{ company_info.employees }}</h3>
+                <p>Сотрудников</p>
+            </div>
+            <div class="stat-item">
+                <h3>200+</h3>
+                <p>Проектов</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Довольных клиентов</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="team-preview">
+    <div class="container">
+        <h2 class="section-title">Команда</h2>
+        <div class="team-grid">
+            {% for member in team %}
+            <div class="team-card">
+                <h3>{{ member.name }}</h3>
+                <p class="team-role">{{ member.role }}</p>
+                <p class="team-bio">{{ member.bio }}</p>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="text-center">
+            <a href="{{ url_for('about') }}" class="btn btn-secondary">Узнать больше</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
